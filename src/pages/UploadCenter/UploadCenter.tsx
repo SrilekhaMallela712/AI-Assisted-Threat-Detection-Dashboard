@@ -5,8 +5,6 @@ import * as XLSX from "xlsx";
 import {
   UploadCloud,
   Database,
-  ShieldCheck,
-  AlertTriangle,
   FileSpreadsheet,
   FileJson,
   FileText,
@@ -14,7 +12,6 @@ import {
   FileCode2,
   BrainCircuit,
   FileArchive,
-  FileCheck,
 } from "lucide-react";
 
 import Header from "../../components/Layout/Header/Header";
@@ -71,11 +68,11 @@ function UploadCenter() {
 
   const [pdfName, setPdfName] = useState("");
 
-  const [sheetNames, setSheetNames] = useState<string[]>([]);
+  const [, setSheetNames] = useState<string[]>([]);
 
   const [fileExtension, setFileExtension] = useState("");
 
-  const [uploadedFile, setUploadedFile] = useState<File | null>(null);
+  const [, setUploadedFile] = useState<File | null>(null);
 
   const [aiSummary, setAiSummary] = useState("");
 
@@ -101,22 +98,13 @@ function UploadCenter() {
 
   const [previewType, setPreviewType] = useState("");
 
-  const [logs, setLogs] = useState<string[]>([]);
+  const [, setLogs] = useState<string[]>([]);
 
   const [uploadTime, setUploadTime] = useState("");
 
   const [analysisTime, setAnalysisTime] = useState("");
 
-  const [supportedTypes] = useState([
-    "CSV",
-    "JSON",
-    "Excel",
-    "PDF",
-    "Image",
-    "TXT",
-    "LOG",
-    "XML",
-  ]);
+  
     const calculateDataset = (data: any[]) => {
     let fraud = 0;
 

@@ -8,7 +8,6 @@ import Sidebar from "../../components/Layout/Sidebar/Sidebar";
 import {
   Sparkles,
   Send,
-  Bot,
   Mic,
 } from "lucide-react";
 

@@ -3,7 +3,6 @@ import NotificationBell from "../../Notification/NotificationBell";
 import {
   Search,
   ChevronDown,
-  Bot,
 } from "lucide-react";
 
 import { useUser } from "../../../context/UserContext";
